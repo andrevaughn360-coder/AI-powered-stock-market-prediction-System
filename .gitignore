@@ -1,0 +1,6 @@
+.env
+__pycache__/
+venv/
+.venv/
+stockmind.db
+node_modules/
